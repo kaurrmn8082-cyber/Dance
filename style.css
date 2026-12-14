@@ -44,6 +44,19 @@ html,body{
             width: 70%;
         }
     }
+
+    /* .box2{
+        .main{
+
+        .dance{
+            width: 100%;
+        }
+
+        .dance2{
+            width: 100%;
+        }
+    }
+    } */
 }
 
 
@@ -72,5 +85,37 @@ nav{
         li:hover{
             color: #fa7f63;
         }
+    }
+}
+
+.box2{
+    background: linear-gradient(90deg, rgb(250, 126, 100) 10%, rgb(235, 171, 40) 94%);
+
+    .main{
+
+    .dance{
+        min-height: 95%;
+        /* background-color: rgb(242, 161, 161); */
+        margin-bottom: 10%;
+        
+
+        .forimg{
+            background-color: rgb(43, 42, 42);
+            width: 70%;
+            height: 42vh;
+            border-radius: 100%;
+            border: 9px solid white;
+        }
+    }
+
+    .dance2{
+        min-height: 100%;
+        .forimg{
+            /* background-color: aquamarine; */
+            width: 90%;
+            height: 55vh;
+        }
+    }
+
     }
 }
