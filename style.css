@@ -93,7 +93,7 @@ nav{
         .total2{
             position: absolute;
             top: 5rem;
-            height: 50vh;
+            min-height: 50vh;
             width: 60%;
             background-color: white;
             text-align: center;
@@ -186,12 +186,12 @@ nav{
     .box4{
         width: 100%;
         .price{
-            height: 50vh;
+            min-height: 50vh;
             min-height: 50vh;
             width: 100%;
 
             .total2{
-                height: 36vh;
+                min-height: 36vh;
             }
         }
     }
