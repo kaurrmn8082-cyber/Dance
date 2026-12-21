@@ -139,8 +139,33 @@ nav{
 }
 
 
+/* SECTION 5 */
+.box5{
+    background-image: url(./images/client-bg.png);
 
 
+    .duo{
+        min-height: 33vh;
+        width: 60%;
+        border-top-left-radius: 100px;
+        border-bottom-left-radius: 100px;
+        background-color: white;
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+    }
+
+    .duo2{
+        border-top-right-radius: 100px;
+        border-bottom-right-radius: 100px;
+        border-top-left-radius: 0px;
+        border-bottom-left-radius: 0px;
+    }
+}
+
+
+
+/* MOBILE CSS */
 @media screen and (max-width:768px){
     nav{
         justify-content: space-between;
@@ -192,6 +217,21 @@ nav{
 
             .total2{
                 min-height: 36vh;
+            }
+        }
+    }
+
+
+    .box5{
+        
+        .duo{
+            width: 95%;
+            border-radius: 30px;
+            display: flex;
+            align-items: start;
+
+            .client{
+                height: 15vh;
             }
         }
     }
